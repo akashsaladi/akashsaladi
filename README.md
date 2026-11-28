@@ -6,7 +6,9 @@
 
 <p>
   <a href="https://hirishi.com"><img src="https://img.shields.io/badge/Portfolio-hirishi.com-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/></a>
-  <a href="https://www.linkedin.com/in/hirishi24"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://www.linkedin.com/in/akashsaladi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://x.com/akash_saladi"><img src="https://img.shields.io/badge/X-@akash__saladi-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://www.instagram.com/akashsaladi"><img src="https://img.shields.io/badge/Instagram-@akashsaladi-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117"/></a>
   <a href="mailto:akashsaladi@outlook.in"><img src="https://img.shields.io/badge/Email-Hire%20me-0078D4?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
