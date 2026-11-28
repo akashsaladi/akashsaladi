@@ -2,12 +2,12 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:7b61ff&height=200&section=header&text=Akash%20Saladi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=ML%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Edge%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=18&animation=fadeIn"/>
 
-<a href="https://hirishi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
+<a href="https://hirishi.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
 
 <p>
-  <a href="https://hirishi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hirishi.vercel.app-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://hirishi.com"><img src="https://img.shields.io/badge/Portfolio-hirishi.com-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://www.linkedin.com/in/hirishi24"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
-  <a href="mailto:harshasivaakashsaladi@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+  <a href="mailto:akashsaladi@outlook.in"><img src="https://img.shields.io/badge/Email-Hire%20me-0078D4?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
 </div>
@@ -166,7 +166,7 @@ Head-to-head study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews — what e
 
 **Building something ambitious? Let's talk.**
 <br/>
-<a href="mailto:harshasivaakashsaladi@gmail.com"><b>harshasivaakashsaladi@gmail.com</b></a> · <a href="https://hirishi.vercel.app"><b>hirishi.vercel.app</b></a>
+<a href="mailto:akashsaladi@outlook.in"><b>akashsaladi@outlook.in</b></a> · <a href="https://hirishi.com"><b>hirishi.com</b></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b61ff,50:00d9ff,100:0d1117&height=110&section=footer"/>
 
