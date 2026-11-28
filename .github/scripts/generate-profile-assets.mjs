@@ -1,6 +1,6 @@
 // Generates the profile README images into ./dist:
-//   github-snake.svg / github-snake-dark.svg  - snake that eats the contribution
-//                                               grid in order, week by week
+//   github-snake.svg / github-snake-dark.svg  - snake that hunts down only the
+//                                               green contribution cells
 //   github-stats.svg                           - GitHub stats card
 // Needs GITHUB_TOKEN (the workflow's built-in token is enough) and GITHUB_USER.
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -74,20 +74,44 @@ function snakeSvg(weeks, theme) {
   const CELL = 11, GAP = 3, PITCH = CELL + GAP, PAD = 12;
   const COLS = weeks.length, ROWS = 7;
   const LEN = 7;            // body length in cells
-  const STEP = 0.09;        // seconds per cell
+  const STEP = 0.11;        // seconds per cell
   const HOLD = 1.5;         // pause on the eaten grid before it resets
   const W = PAD * 2 + COLS * PITCH - GAP, H = PAD * 2 + ROWS * PITCH - GAP;
   const cx = (c) => PAD + c * PITCH + CELL / 2;
   const cy = (r) => PAD + r * PITCH + CELL / 2;
 
-  // Path: slide in from the left on row 0, sweep every week top->bottom then
-  // bottom->top (a zig-zag, so the cells are eaten in order), then slide out right.
+  // Green cells, keyed "col,row" -> level.
+  const green = new Map();
+  weeks.forEach((w, c) => w.contributionDays.forEach((d) => {
+    const lvl = LEVEL[d.contributionLevel] ?? 0;
+    if (lvl > 0) green.set(`${c},${d.weekday}`, lvl);
+  }));
+
+  // Path: the snake only hunts green cells. From its current spot it heads for
+  // the nearest uneaten green cell (ties go to the earlier week), walking the
+  // grid one cell at a time; it never sweeps empty rows for nothing.
   const path = [];
-  for (let c = -(LEN + 2); c < 0; c++) path.push([c, 0]);
-  for (let c = 0; c < COLS; c++)
-    for (let i = 0; i < ROWS; i++) path.push([c, c % 2 === 0 ? i : ROWS - 1 - i]);
-  const lastRow = path[path.length - 1][1];
-  for (let c = COLS; c < COLS + LEN + 3; c++) path.push([c, lastRow]);
+  const startRow = 3;
+  for (let c = -(LEN + 3); c < 0; c++) path.push([c, startRow]);
+  const left = new Set(green.keys());
+  let [hc, hr] = [-1, startRow];
+  const stepTo = (c, r) => { hc = c; hr = r; path.push([c, r]); left.delete(`${c},${r}`); };
+  while (left.size) {
+    let best = null, bd = Infinity;
+    for (const k of left) {
+      const [c, r] = k.split(",").map(Number);
+      const d = Math.abs(c - hc) + Math.abs(r - hr);
+      if (d < bd || (d === bd && (c < best[0] || (c === best[0] && r < best[1])))) { bd = d; best = [c, r]; }
+    }
+    const [tc, tr] = best;
+    // Move vertically first when already in the target's week, else horizontally;
+    // any green cell crossed on the way is eaten too.
+    while (hr !== tr && hc === tc) stepTo(hc, hr + Math.sign(tr - hr));
+    while (hc !== tc) stepTo(hc + Math.sign(tc - hc), hr);
+    while (hr !== tr) stepTo(hc, hr + Math.sign(tr - hr));
+  }
+  // Exit off the right edge.
+  for (let c = hc + 1; c < COLS + LEN + 3; c++) stepTo(c, hr);
 
   const N = path.length;
   const D = (N - 1) * STEP + HOLD;
@@ -105,8 +129,9 @@ function snakeSvg(weeks, theme) {
   });
   move += `100%{transform:translate(${r2(cx(path[N - 1][0]))}px,${r2(cy(path[N - 1][1]))}px) rotate(${r2(angles[N - 1])}deg)}}`;
 
-  // Cells: each green cell disappears the moment the head reaches it.
-  const order = new Map(path.map(([c, r], k) => [`${c},${r}`, k]));
+  // Cells: each green cell disappears the moment the head first reaches it.
+  const order = new Map();
+  path.forEach(([c, r], k) => { if (!order.has(`${c},${r}`)) order.set(`${c},${r}`, k); });
   let cells = "", cellCss = "", n = 0;
   weeks.forEach((w, c) => {
     for (const d of w.contributionDays) {
