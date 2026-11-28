@@ -1,15 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:7b61ff&height=200&section=header&text=Akash%20Saladi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=ML%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Edge%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=18&animation=fadeIn"/>
+<img width="100%" src="assets/header.svg" alt="Akash Saladi — ML · Computer Vision · Edge AI · Full-Stack"/>
 
-<a href="https://hirishi.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
+<a href="https://saladi.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
 
 <p>
-  <a href="https://hirishi.com"><img src="https://img.shields.io/badge/Portfolio-hirishi.com-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://saladi.dev"><img src="https://img.shields.io/badge/Website-saladi.dev-ff5a1f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NCA2NCc%2BPGRlZnM%2BPGxpbmVhckdyYWRpZW50IGlkPSdnJyB4MT0nMCcgeTE9JzAnIHgyPScuMycgeTI9JzEnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nI2ZmNzMzMycvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI2UyMzYwYicvPjwvbGluZWFyR3JhZGllbnQ%2BPC9kZWZzPjxyZWN0IHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgcng9JzE1JyBmaWxsPSd1cmwoI2cpJy8%2BPHBhdGggdHJhbnNmb3JtPSdtYXRyaXgoMC4wNTU0MiAwIDAgLTAuMDU1NDIgNy4yMyA0NS41MiknIGZpbGw9JyMxNDA5MDQnIGQ9J000NzMgLTEyUTMxMiAtMTIgMjE1LjAgMjYuMFExMTggNjQgNzUuMCAxMjkuMFEzMiAxOTQgMzIgMjczUTMyIDM3OCA5MS41IDQzOS4wUTE1MSA1MDAgMjUxIDUwMFEzMjggNTAwIDM2OS41IDQ1Ny4wUTQxMSA0MTQgNDExIDM1NFE0MTEgMjA4IDIzNyAyMDhRMjE4IDIwOCAyMDEuMCAyMTEuNVExODQgMjE1IDE2OSAyMjFRMTgwIDE5MCAyMTMuNSAxNjQuNVEyNDcgMTM5IDMxMC41IDEyNC4wUTM3NCAxMDkgNDc0IDEwOVE1MzcgMTA5IDU5MS41IDExNS4wUTY0NiAxMjEgNjgwLjAgMTM1LjVRNzE0IDE1MCA3MTQgMTc1UTcxNCAxODAgNzEzIDE4NFE2ODggMTc4IDY1Ny4wIDE3NS4wUTYyNiAxNzIgNTgyIDE3MkgzOTNWMjc0SDU1NFE1MjYgMjkyIDUxMC41IDMxNy41UTQ5NSAzNDMgNDk1IDM3NVE0OTUgNDI4IDUzOC4wIDQ2NC4wUTU4MSA1MDAgNjcyIDUwMFE3MzggNTAwIDc4MC4wIDQ3OS41UTgyMiA0NTkgODQyLjAgNDI2LjBRODYyIDM5MyA4NjIgMzU0UTg2MiAzMTkgODQ4LjUgMjkwLjBRODM1IDI2MSA4MTIgMjM5UTg0NiAyMDggODQ2IDE2MVE4NDYgMTA5IDgxMC4wIDcwLjBRNzc0IDMxIDY5Mi4wIDkuNVE2MTAgLTEyIDQ3MyAtMTJaTTYxNSAzNTdRNjE1IDMxNCA3MDIgMjkwUTcxOSAzMDAgNzI4LjUgMzEzLjBRNzM4IDMyNiA3MzggMzQ3UTczOCAzNjcgNzI0LjAgMzg0LjBRNzEwIDQwMSA2NzIgNDAxUTY0NyA0MDEgNjMxLjAgMzg5LjVRNjE1IDM3OCA2MTUgMzU3Wk0yNDMgNDAxUTIxMiA0MDEgMTkwLjUgMzc4LjBRMTY5IDM1NSAxNjQgMzIxUTE3NiAzMTQgMTkwLjUgMzA5LjVRMjA1IDMwNSAyMjEgMzA1UTI1MSAzMDUgMjcwLjUgMzE2LjVRMjkwIDMyOCAyOTAgMzU1UTI5MCAzNzIgMjc4LjAgMzg2LjVRMjY2IDQwMSAyNDMgNDAxWicvPjwvc3ZnPg%3D%3D&labelColor=0d1117" alt="Website saladi.dev"/></a>
   <a href="https://www.linkedin.com/in/akashsaladi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://x.com/akash_saladi"><img src="https://img.shields.io/badge/X-@akash__saladi-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/></a>
   <a href="https://www.instagram.com/akashsaladi"><img src="https://img.shields.io/badge/Instagram-@akashsaladi-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117"/></a>
-  <a href="mailto:akashsaladi@outlook.in"><img src="https://img.shields.io/badge/Email-Hire%20me-0078D4?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=0d1117"/></a>
+  <a href="mailto:akash@saladi.dev"><img src="https://img.shields.io/badge/Email-Hire%20me-0078D4?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
 </div>
@@ -168,7 +168,7 @@ Head-to-head study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews — what e
 
 **Building something ambitious? Let's talk.**
 <br/>
-<a href="mailto:akashsaladi@outlook.in"><b>akashsaladi@outlook.in</b></a> · <a href="https://hirishi.com"><b>hirishi.com</b></a>
+<a href="mailto:akash@saladi.dev"><b>akash@saladi.dev</b></a> · <a href="https://saladi.dev"><b>saladi.dev</b></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b61ff,50:00d9ff,100:0d1117&height=110&section=footer"/>
 
