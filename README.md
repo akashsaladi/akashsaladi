@@ -22,7 +22,8 @@
 
 CSE undergrad at **SRM University AP** who likes the hard end of the stack: squeezing neural networks onto **Arduino-class hardware**, teaching cameras to **read number plates**, and testing whether **quantum circuits** can catch network intrusions — then wrapping it all in clean, deployed web apps.
 
-- 🔬 **Research Intern** — TinyML, Computer Vision, Quantum ML
+- ⚛️ **Student Executive Lead** — Amaravati's first **Qiskit Fall Fest**
+- 🔬 **Research Intern** — TinyML, Computer Vision, Quantum ML · **Patent filed**
 - 🚀 **Ships to production** — full-stack apps live on Vercel
 - 🏆 **AP EAPCET 2023** — State Rank **1021** of 3,00,000+
 - 💼 **Open to** SDE / ML internships & research collaborations
@@ -54,7 +55,7 @@ const akash = {
 #### 🌾 TinyML Pest Detection
 <sub>Summer Research Intern · SRM AP · May – Jul 2025</sub>
 
-Low-power image classifier running **on-device** on an Arduino Nano 33 BLE — full hardware + software prototype for edge inference. **Patent filing in progress.**
+Low-power image classifier running **on-device** on an Arduino Nano 33 BLE — full hardware + software prototype for edge inference. **Patent filed.**
 
 </td>
 <td width="33%" valign="top">
@@ -153,9 +154,9 @@ Head-to-head study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews — what e
 
 <div align="center">
 
-| 🏆 AP EAPCET 2023 | 📚 Class X | 📖 Intermediate | 🧾 Patent |
-|:---:|:---:|:---:|:---:|
-| State Rank **1021** / 3L+ | **100%** | **96.1%** | Filing in progress |
+| ⚛️ Qiskit Fall Fest | 🧾 Patent | 🏆 AP EAPCET 2023 | 📚 Class X | 📖 Intermediate |
+|:---:|:---:|:---:|:---:|:---:|
+| Student Executive Lead,<br/>Amaravati's **first** | **Filed** (TinyML) | State Rank **1021** / 3L+ | **100%** | **96.1%** |
 
 </div>
 
