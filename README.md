@@ -1,268 +1,172 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:7b61ff&height=200&section=header&text=Akash%20Saladi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=ML%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Edge%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=18&animation=fadeIn"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=50&lines=HARSHA+SIVA+AKASH+SALADI;AKASH+SALADI" alt="Name" /></a>
-
-<img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="100%" height="2">
-
-<table>
-<tr>
-<td>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=500&color=00D9FF&vCenter=true&repeat=true&width=280&height=50&lines=%F0%9F%A4%96+Machine+Learning;%F0%9F%A7%A0+Computer+Vision;%F0%9F%94%AC+TinyML+%26+Edge+AI;%F0%9F%92%BB+Full-Stack+Dev;%F0%9F%9A%80+Research+Intern" alt="Typing SVG" /></a>
-</td>
-<td>
-<img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="250">
-</td>
-</tr>
-</table>
+<a href="https://hirishi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
 
 <p>
-  <a href="mailto:harshasivaakashsaladi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://hirishi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://gitlab.com/hirishi24"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/hirishi24"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://hirishi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hirishi.vercel.app-00d9ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://www.linkedin.com/in/hirishi24"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+  <a href="mailto:harshasivaakashsaladi@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
 </p>
-
-<!-- AI Brain Animation -->
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-<!-- Coding Animation -->
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="350">
-
-```yaml
-name: Harsha Siva Akash Saladi
-location: Amaravati, India
-education: B.Tech CSE @ SRM University AP 
-role: Student Developer | Research Intern
-interests: [TinyML, Computer Vision, Edge AI, Full-Stack]
-```
-
-- 🎓 CSE undergraduate with a strong academic foundation (**100% in Class X**, **96.1% in Intermediate**)
-- 🔬 Research Intern working on **TinyML** and **Computer Vision** applications
-- 🏆 **AP EAPCET 2023** — State Rank **1021** out of 3,00,000+ candidates
-- 📚 Currently rebuilding fundamentals with a **growth-first mindset**
-
-<br clear="both">
-
----
-
-## 🎯 Current Focus
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
-</div>
-
-```
-├── 🧠 Deepening DSA & Problem Solving Skills
-├── 🔍 Research: ANPR System for Traffic Enforcement
-├── 🌱 Exploring: Edge AI & TinyML Applications
-└── 🛠️ Building: Full-Stack Web Projects
-```
-
----
-
-## 🛠️ Skills & Technologies
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400">
-</div>
-
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🤖 AI/ML & Data Science</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TinyML-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🌐 Web Development</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🗄️ Databases</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🧰 Tools & Platforms</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-</details>
-
-<details open>
-<summary><b>📖 CS Fundamentals</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Structures-4285F4?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OOP-7B68EE?style=for-the-badge&logo=buffer&logoColor=white"/>
-</p>
-</details>
-
----
-
-## 🔬 Research & Experience
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500">
-</div>
+<br/>
 
 <table>
 <tr>
-<td width="50%">
+<td width="60%" valign="top">
 
-### 🌾 TinyML Pest Detection
-**Summer Research Intern @ SRM AP**  
-`May 2025 - July 2025`
+### 👋 Hi, I'm Akash
 
-- Deployed low-power image classification on **Arduino Nano 33 BLE**
-- Built hardware-software prototype for **edge inference**
-- Co-developing patentable innovation (IP filing in progress)
+CSE undergrad at **SRM University AP** who likes the hard end of the stack: squeezing neural networks onto **Arduino-class hardware**, teaching cameras to **read number plates**, and testing whether **quantum circuits** can catch network intrusions — then wrapping it all in clean, deployed web apps.
+
+- 🔬 **Research Intern** — TinyML, Computer Vision, Quantum ML
+- 🚀 **Ships to production** — full-stack apps live on Vercel
+- 🏆 **AP EAPCET 2023** — State Rank **1021** of 3,00,000+
+- 💼 **Open to** SDE / ML internships & research collaborations
 
 </td>
-<td width="50%">
+<td width="40%" valign="top">
 
-### 🚗 ANPR System
-**Research Intern**  
-`August 2025 - Present`
-
-- Building **Automatic Number Plate Recognition** system
-- Integrating with **e-challan system** for traffic enforcement
-- Focus on reducing manual intervention in violation detection
+```ts
+const akash = {
+  based:   "Amaravati, India 🇮🇳",
+  study:   "B.Tech CSE @ SRM AP",
+  focus:   ["TinyML", "CV", "QML"],
+  builds:  ["React", "Node", "Python"],
+  speaks:  ["Telugu", "English"],
+  motto:   "Ship it, measure it, improve it.",
+};
+```
 
 </td>
 </tr>
 </table>
 
----
-
-## 🚀 Projects
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-</div>
+## 🔬 Research Experience
 
 <table>
 <tr>
-<td width="100%">
+<td width="33%" valign="top">
 
-### 📄 Automated Invoice Generator
-**Python Application**
+#### 🌾 TinyML Pest Detection
+<sub>Summer Research Intern · SRM AP · May – Jul 2025</sub>
 
-Desktop application for generating itemized invoices with GST calculations
+Low-power image classifier running **on-device** on an Arduino Nano 33 BLE — full hardware + software prototype for edge inference. **Patent filing in progress.**
 
-**Tech Stack:**
-```
-Python • Tkinter • ReportLab
-```
+</td>
+<td width="33%" valign="top">
 
-[![GitHub](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akashsaladi)
+#### 🚗 ANPR for Traffic Enforcement
+<sub>Research Intern · Aug 2025 – Present</sub>
+
+Automatic Number Plate Recognition pipeline wired into an **e-challan system**, cutting manual work out of violation detection.
+
+</td>
+<td width="33%" valign="top">
+
+#### ⚛️ Quantum Anomaly Detection
+<sub>UROP · SRM AP</sub>
+
+**8-qubit quantum autoencoder** with quantum–classical score fusion for network intrusion detection on NSL-KDD, built in **Qiskit**.
 
 </td>
 </tr>
 </table>
 
----
+## 🚀 Featured Projects
 
-## 📊 GitHub Stats
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [🎓 Unibuddy](https://github.com/akashsaladi/unibuddy)
+Attendance-intelligence platform for SRM AP students: real-time attendance, live class status and schedule analytics. Three independently deployed services, including a **Python ML captcha solver**.
+
+`React` `Vite` `Node.js` `Express` `Python`
+&nbsp;[**Live →**](https://unibuddy-rouge.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+#### [⚡ Shortest Path Visualizer](https://github.com/akashsaladi/daa_project)
+Interactive graph-theory sandbox that traces and compares **Dijkstra** vs **Bellman–Ford** step by step on weighted graphs.
+
+`React` `TypeScript` `Vite` `Tailwind v4`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [💬 Claude Chat Exporter](https://github.com/akashsaladi/claude-chat-exporter)
+Zero-dependency JS tool that exports full Claude conversations to clean Markdown, so context carries over between sessions.
+
+`JavaScript` `Markdown`
+
+</td>
+<td width="50%" valign="top">
+
+#### [🎬 Sentiment Analysis: RNN vs LSTM vs GRU](https://github.com/akashsaladi/Sentiment-Analysis-RNN-LSTM-GRU)
+Head-to-head study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews — what each architecture buys you.
+
+`Python` `TensorFlow` `Deep Learning`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<a href="https://github.com/akashsaladi">
-  <img src="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-stats.svg" height="170"/>
+<img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts&theme=dark" height="48"/><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,arduino&theme=dark" height="48"/>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,django,tailwind&theme=dark" height="48"/><br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,linux,vercel,vscode&theme=dark" height="48"/>
+
+<sub>Languages · AI/ML & Edge · Web · Data & Tooling — plus <b>Qiskit</b> for quantum ML</sub>
+
+</div>
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/akashsaladi?tab=repositories">
+  <img src="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-stats.svg" height="170" alt="GitHub stats"/>
 </a>
 
 <br/><br/>
 
-<!-- Snake Animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-snake.svg">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-snake-dark.svg">
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/akashsaladi/akashsaladi/output/github-snake-dark.svg">
 </picture>
 
 </div>
-
----
 
 ## 🏅 Highlights
 
 <div align="center">
 
-| 🎯 Achievement | 📝 Details |
-|:---:|:---|
-| 🏆 **AP EAPCET 2023** | State Rank 1021 / 3,00,000+ |
-| 📚 **Class X** | 100% Score |
-| 📖 **Intermediate** | 96.1% Score |
+| 🏆 AP EAPCET 2023 | 📚 Class X | 📖 Intermediate | 🧾 Patent |
+|:---:|:---:|:---:|:---:|
+| State Rank **1021** / 3L+ | **100%** | **96.1%** | Filing in progress |
 
 </div>
 
----
-
-## 🌐 Let's Connect
-
 <div align="center">
-  
-<p>
-  <a href="mailto:harshasivaakashsaladi@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://hirishi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/hirishi24">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
 
 <br/>
 
-**Languages:** Telugu (Native) • English (Fluent)
+**Building something ambitious? Let's talk.**
+<br/>
+<a href="mailto:harshasivaakashsaladi@gmail.com"><b>harshasivaakashsaladi@gmail.com</b></a> · <a href="https://hirishi.vercel.app"><b>hirishi.vercel.app</b></a>
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b61ff,50:00d9ff,100:0d1117&height=110&section=footer"/>
 
 </div>
