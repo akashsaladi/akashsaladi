@@ -18,7 +18,10 @@
 
 Computer Science undergraduate at **SRM University AP** working at the hard end of the stack: running neural networks on **microcontroller-class hardware**, teaching cameras to **read number plates**, and testing whether **quantum circuits** can detect network intrusions, then shipping the results as clean, deployed web apps.
 
-- **Student Executive Lead** of Amaravati's first **Qiskit Fall Fest**
+> [!IMPORTANT]
+> **Student Executive Lead, IBM Quantum Qiskit Fall Fest 2026**  
+> Led Amaravati's first Qiskit Fall Fest, IBM Quantum's global student event series, at SRM University AP.
+
 - **Research Intern** in TinyML, Computer Vision and Quantum ML, with a **patent filed**
 - **AP EAPCET 2023** State Rank **1021** of 3,00,000+ candidates
 - **Open to** SDE and ML internships and research collaborations
@@ -92,7 +95,7 @@ Comparative study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews.
 
 ## Highlights
 
-- **Qiskit Fall Fest:** Student Executive Lead of Amaravati's first edition
+- **IBM Quantum Qiskit Fall Fest 2026:** Student Executive Lead of Amaravati's first edition
 - **Patent:** filed for the TinyML pest detection system
 - **AP EAPCET 2023:** State Rank 1021 of 3,00,000+
 - **Academics:** 100% in Class X, 96.1% in Intermediate
