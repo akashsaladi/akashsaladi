@@ -46,27 +46,22 @@ Automatic Number Plate Recognition pipeline integrated with an e-challan system 
 **Quantum Anomaly Detection** · UROP, SRM AP  
 8-qubit quantum autoencoder with quantum-classical score fusion for network intrusion detection on NSL-KDD, built with Qiskit.
 
-## Selected Projects
+## Projects
 
-**[Unibuddy](https://github.com/akashsaladi/unibuddy)** · [Live](https://unibuddy-rouge.vercel.app)  
-Attendance-intelligence platform for SRM AP students: real-time attendance, live class status and schedule analytics, across three independently deployed services including a Python ML captcha solver.  
-`React` `Vite` `Node.js` `Express` `Python`
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Unibuddy](https://github.com/akashsaladi/unibuddy)** · [Repo](https://github.com/akashsaladi/unibuddy) · [Live](https://unibuddy-rouge.vercel.app)  
+Real-time attendance and class schedule analytics for SRM AP students.
 
-**[saladi.dev](https://github.com/akashsaladi/saladi.dev)** · [Live](https://saladi.dev)  
-Personal site with a custom WebGL lens shader, a scrolling card column drawn on canvas, and light and dark themes. No frameworks, no build step.  
-`JavaScript` `WebGL` `Canvas`
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[saladi.dev](https://github.com/akashsaladi/saladi.dev)** · [Repo](https://github.com/akashsaladi/saladi.dev) · [Live](https://saladi.dev)  
+Personal site with a hand-written WebGL lens shader and light and dark themes.
 
-**[Shortest Path Visualizer](https://github.com/akashsaladi/daa_project)**  
-Interactive graph sandbox that traces and compares Dijkstra and Bellman-Ford step by step on weighted graphs.  
-`React` `TypeScript` `Vite` `Tailwind CSS`
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Shortest Path Visualizer](https://github.com/akashsaladi/daa_project)** · [Repo](https://github.com/akashsaladi/daa_project)  
+Step-by-step Dijkstra vs Bellman-Ford on weighted graphs.
 
-**[Claude Chat Exporter](https://github.com/akashsaladi/claude-chat-exporter)**  
-Zero-dependency JavaScript tool that exports full Claude conversations to clean Markdown for context continuity between sessions.  
-`JavaScript`
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Claude Chat Exporter](https://github.com/akashsaladi/claude-chat-exporter)** · [Repo](https://github.com/akashsaladi/claude-chat-exporter)  
+Exports full Claude conversations to clean Markdown.
 
-**[Sentiment Analysis: RNN vs LSTM vs GRU](https://github.com/akashsaladi/Sentiment-Analysis-RNN-LSTM-GRU)**  
-Comparative study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews.  
-`Python` `TensorFlow`
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Sentiment Analysis: RNN vs LSTM vs GRU](https://github.com/akashsaladi/Sentiment-Analysis-RNN-LSTM-GRU)** · [Repo](https://github.com/akashsaladi/Sentiment-Analysis-RNN-LSTM-GRU)  
+Comparing four recurrent architectures on IMDB reviews.
 
 ## Tech Stack
 
