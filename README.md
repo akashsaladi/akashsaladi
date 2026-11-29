@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/header.svg" alt="Akash Saladi — ML · Computer Vision · Edge AI · Full-Stack"/>
+<img width="100%" src="assets/header.svg" alt="Akash Saladi: ML, Computer Vision, Edge AI, Full-Stack"/>
 
 <a href="https://saladi.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=560&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
 
@@ -16,11 +16,11 @@
 
 ## About
 
-Computer Science undergraduate at **SRM University AP** working at the hard end of the stack: running neural networks on **microcontroller-class hardware**, teaching cameras to **read number plates**, and testing whether **quantum circuits** can detect network intrusions — then shipping the results as clean, deployed web apps.
+Computer Science undergraduate at **SRM University AP** working at the hard end of the stack: running neural networks on **microcontroller-class hardware**, teaching cameras to **read number plates**, and testing whether **quantum circuits** can detect network intrusions, then shipping the results as clean, deployed web apps.
 
-- **Student Executive Lead** — Amaravati's first **Qiskit Fall Fest**
-- **Research Intern** — TinyML, Computer Vision and Quantum ML; **patent filed**
-- **AP EAPCET 2023** — State Rank **1021** of 3,00,000+ candidates
+- **Student Executive Lead** of Amaravati's first **Qiskit Fall Fest**
+- **Research Intern** in TinyML, Computer Vision and Quantum ML, with a **patent filed**
+- **AP EAPCET 2023** State Rank **1021** of 3,00,000+ candidates
 - **Open to** SDE and ML internships and research collaborations
 
 ```ts
@@ -34,14 +34,14 @@ const akash = {
 
 ## Research
 
-**TinyML Pest Detection** · Summer Research Intern, SRM AP · May – Jul 2025  
+**TinyML Pest Detection** · Summer Research Intern, SRM AP · May to Jul 2025  
 Low-power image classifier running on-device on an Arduino Nano 33 BLE, with a complete hardware and software prototype for edge inference. Patent filed.
 
-**ANPR for Traffic Enforcement** · Research Intern · Aug 2025 – Present  
+**ANPR for Traffic Enforcement** · Research Intern · Aug 2025 to Present  
 Automatic Number Plate Recognition pipeline integrated with an e-challan system to remove manual work from violation detection.
 
 **Quantum Anomaly Detection** · UROP, SRM AP  
-8-qubit quantum autoencoder with quantum–classical score fusion for network intrusion detection on NSL-KDD, built with Qiskit.
+8-qubit quantum autoencoder with quantum-classical score fusion for network intrusion detection on NSL-KDD, built with Qiskit.
 
 ## Selected Projects
 
@@ -54,7 +54,7 @@ Personal site with a custom WebGL lens shader, a scrolling card column drawn on 
 `JavaScript` `WebGL` `Canvas`
 
 **[Shortest Path Visualizer](https://github.com/akashsaladi/daa_project)**  
-Interactive graph sandbox that traces and compares Dijkstra and Bellman–Ford step by step on weighted graphs.  
+Interactive graph sandbox that traces and compares Dijkstra and Bellman-Ford step by step on weighted graphs.  
 `React` `TypeScript` `Vite` `Tailwind CSS`
 
 **[Claude Chat Exporter](https://github.com/akashsaladi/claude-chat-exporter)**  
@@ -92,10 +92,10 @@ Comparative study of SimpleRNN, LSTM, GRU and BiLSTM on IMDB reviews.
 
 ## Highlights
 
-- **Qiskit Fall Fest** — Student Executive Lead of Amaravati's first edition
-- **Patent** — filed for the TinyML pest detection system
-- **AP EAPCET 2023** — State Rank 1021 of 3,00,000+
-- **Academics** — 100% in Class X, 96.1% in Intermediate
+- **Qiskit Fall Fest:** Student Executive Lead of Amaravati's first edition
+- **Patent:** filed for the TinyML pest detection system
+- **AP EAPCET 2023:** State Rank 1021 of 3,00,000+
+- **Academics:** 100% in Class X, 96.1% in Intermediate
 
 ## Contact
 
