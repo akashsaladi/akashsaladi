@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/header.svg" alt="Akash Saladi: ML, Computer Vision, Edge AI, Full-Stack"/>
+<img width="100%" src="assets/header.svg" alt="Akash Saladi: Edge AI, Quantum ML, Full-Stack"/>
 
 <a href="https://saladi.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=560&lines=I+build+AI+that+runs+on+a+microcontroller.;I+ship+full-stack+apps+people+actually+use.;Research+Intern+%E2%80%A2+TinyML+%E2%80%A2+Quantum+ML+%E2%80%A2+CV" alt="Typing intro"/></a>
 
@@ -22,6 +22,7 @@ Computer Science undergraduate at **SRM University AP** working at the hard end 
 > **Student Executive Lead, IBM Quantum Qiskit Fall Fest 2026**  
 > Led Amaravati's first Qiskit Fall Fest, IBM Quantum's global student event series, at SRM University AP.
 
+- **Student Organiser**, [NGIS-2026](https://www.srmap.edu.in/news/5-day-workshop-on-next-generation-intelligent-systems/), a national 5-day workshop on Next Generation Intelligent Systems
 - **Research Intern** in TinyML, Computer Vision and Quantum ML, with a **patent filed**
 - **AP EAPCET 2023** State Rank **1021** of 3,00,000+ candidates
 - **Open to** SDE and ML internships and research collaborations
@@ -54,7 +55,7 @@ Real-time attendance and class schedule analytics for SRM AP students.
 <img src="assets/folder.svg" width="14" height="14" alt=""/> **[saladi.dev](https://github.com/akashsaladi/saladi.dev)** · [Repo](https://github.com/akashsaladi/saladi.dev) · [Live](https://saladi.dev)  
 Personal site with a hand-written WebGL lens shader and light and dark themes.
 
-<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Shortest Path Visualizer](https://github.com/akashsaladi/daa_project)** · [Repo](https://github.com/akashsaladi/daa_project)  
+<img src="assets/folder.svg" width="14" height="14" alt=""/> **[Shortest Path Visualizer](https://github.com/akashsaladi/shortest-path-visualizer)** · [Repo](https://github.com/akashsaladi/shortest-path-visualizer)  
 Step-by-step Dijkstra vs Bellman-Ford on weighted graphs.
 
 <img src="assets/folder.svg" width="14" height="14" alt=""/> **[Claude Chat Exporter](https://github.com/akashsaladi/claude-chat-exporter)** · [Repo](https://github.com/akashsaladi/claude-chat-exporter)  
@@ -91,6 +92,7 @@ Comparing four recurrent architectures on IMDB reviews.
 ## Highlights
 
 - **IBM Quantum Qiskit Fall Fest 2026:** Student Executive Lead of Amaravati's first edition
+- **NGIS-2026 National Workshop:** Student Organiser of a 5-day workshop on Next Generation Intelligent Systems by the Department of CSE, SRM University AP, July 2026. 72 participants from 25 institutions ([news](https://www.srmap.edu.in/news/5-day-workshop-on-next-generation-intelligent-systems/))
 - **Patent:** filed for the TinyML pest detection system
 - **AP EAPCET 2023:** State Rank 1021 of 3,00,000+
 - **Academics:** 100% in Class X, 96.1% in Intermediate
