@@ -23,7 +23,7 @@ Computer Science undergraduate at **SRM University AP** working at the hard end 
 > Led Amaravati's first Qiskit Fall Fest, IBM Quantum's global student event series, at SRM University AP.
 
 - **Student Organiser**, [NGIS-2026](https://www.srmap.edu.in/news/5-day-workshop-on-next-generation-intelligent-systems/), a national 5-day workshop on Next Generation Intelligent Systems
-- **Research Intern** in TinyML, Computer Vision and Quantum ML, with a **patent filed**
+- **Summer Research Intern** in TinyML, with a **published patent application**, plus university projects in Computer Vision and Quantum ML
 - **AP EAPCET 2023** State Rank **1021** of 3,00,000+ candidates
 - **Open to** SDE and ML internships and research collaborations
 
@@ -39,9 +39,9 @@ const akash = {
 ## Research
 
 **TinyML Pest Detection** · Summer Research Intern, SRM AP · May to Jul 2025  
-Low-power image classifier running on-device on an Arduino Nano 33 BLE, with a complete hardware and software prototype for edge inference. Patent filed.
+Low-power image classifier running on-device on an Arduino Nano 33 BLE, with a complete hardware and software prototype for edge inference. Patent application published in September 2026.
 
-**ANPR for Traffic Enforcement** · Research Intern · Aug 2025 to Present  
+**ANPR for Traffic Enforcement** · Interdisciplinary Project (IDP), SRM AP · Aug 2025 to Present  
 Automatic Number Plate Recognition pipeline integrated with an e-challan system to remove manual work from violation detection.
 
 **Quantum Anomaly Detection** · UROP, SRM AP  
@@ -93,7 +93,7 @@ Comparing four recurrent architectures on IMDB reviews.
 
 - **IBM Quantum Qiskit Fall Fest 2026:** Student Executive Lead of Amaravati's first edition
 - **NGIS-2026 National Workshop:** Student Organiser of a 5-day workshop on Next Generation Intelligent Systems by the Department of CSE, SRM University AP, July 2026. 72 participants from 25 institutions ([news](https://www.srmap.edu.in/news/5-day-workshop-on-next-generation-intelligent-systems/))
-- **Patent:** filed for the TinyML pest detection system
+- **Patent application:** published in September 2026 for the TinyML pest detection system
 - **AP EAPCET 2023:** State Rank 1021 of 3,00,000+
 - **Academics:** 100% in Class X, 96.1% in Intermediate
 
